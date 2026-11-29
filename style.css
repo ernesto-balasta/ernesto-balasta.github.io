@@ -220,8 +220,18 @@ table.rules tr:last-child td{border-bottom:0}
   .nav a{padding:12px 0;border-top:1px solid var(--border)}
   .nav .btn{margin-top:12px}
 }
-
 /* fixes */
 .brand .monogram{display:flex;color:#fff;font-size:15px;line-height:1}
 @media (max-width:639px){ .brand .brand-sub{display:none} .site-header .container{flex-wrap:wrap} }
 .brand strong{color:var(--navy)}
+.site-logo{
+    height:48px;
+    width:auto;
+    display:block;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
