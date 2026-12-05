@@ -1,4 +1,5 @@
-Put your images in this folder using EXACTLY these file names.
+The site files and all future screenshots belong in the repository root.
+Put your screenshots there using EXACTLY these file names.
 Until a file is here, the site shows a grey placeholder box instead, so nothing breaks.
 
 Blur or cover customer names, order numbers, EANs, email addresses and all euro amounts first.
