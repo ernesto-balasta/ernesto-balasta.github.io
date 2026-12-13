@@ -105,6 +105,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offse
 .section.field-dark .section-head .eyebrow{color:var(--on-navy-link)}
 .section.field-dark .section-head .lead{color:var(--on-navy-2)}
 .section.field-dark.feedback-section .feedback-artwork figcaption{color:var(--on-navy-2)}
+.section.field-dark .closing{color:var(--on-navy-2)}
 .about-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
 .about-grid .copy{display:flex;flex-direction:column;gap:16px;font-size:17px}
 
