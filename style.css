@@ -143,7 +143,7 @@ figure.shot-large figcaption{font-size:14px;line-height:22px;color:var(--slate)}
 
 /* Gallery */
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.gallery figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:10px;border:1px solid var(--teal);border-radius:12px;padding:16px}
 .gallery figcaption{display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:22px;color:var(--slate)}
 .gallery figcaption strong{color:var(--navy);font-size:15px}
 
