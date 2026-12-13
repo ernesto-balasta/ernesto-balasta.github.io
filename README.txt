@@ -13,7 +13,7 @@ CASE-STUDY CARDS (also used on each case-study page)
   revenue-dashboard.png daily revenue sheet, header + one week
   channel-pl.png        P&L layout for one channel
   masterfile.png        masterfile tab bar + Read Me tab
-  amazon-listings.png   Amazon NL parent/child rows
+  amazon-listings.png   fictional Amazon DE parent/child flat-file rows
   returns-sop.png       returns SOP cover + exceptions table
 
 GALLERY (Work samples section)
@@ -21,7 +21,7 @@ GALLERY (Work samples section)
   g-bol-report.png      Bol report, green section + action table
   g-pl.png              channel P&L
   g-masterfile.png      masterfile Read Me
-  g-variations.png      Amazon variation listings
+  g-variations.png      fictional Amazon DE variation flat file
   g-keywords.png        keyword bank columns
   g-stock.png           stock import sheet
   g-health-check.png    daily health check sheet
