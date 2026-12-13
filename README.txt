@@ -13,7 +13,7 @@ CASE-STUDY CARDS (also used on each case-study page)
   revenue-dashboard.png daily revenue sheet, header + one week
   channel-pl.png        P&L layout for one channel
   masterfile.png        masterfile tab bar + Read Me tab
-  amazon-listings.png   fictional Amazon DE parent/child flat-file rows
+  amazon-listings.png   Amazon NL parent/child rows
   returns-sop.png       returns SOP cover + exceptions table
 
 GALLERY (Work samples section)
