@@ -87,6 +87,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offse
 .field-intro .stat:first-child{padding-left:0}
 .field-intro .stat:last-child{border-right:0}
 .field-intro .stat strong{color:#fff;font-family:Georgia,'Times New Roman',serif}
+.field-intro .stat:nth-child(3) strong{font-size:clamp(24px,2.6vw,32px)}
 .field-intro .stat span{color:var(--on-navy-2)}
 
 /* Proof bar */
